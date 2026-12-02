@@ -6,7 +6,7 @@
 
 Comecei na programação e hoje foco em **ciência de dados**. Gosto de projetos que saem do notebook: modelos avaliados sem vazamento, testes, CI e deploy.
 
-[LinkedIn](https://www.linkedin.com/in/pedro-henrique-ostroski/) · [Site do Oráculo do Mestre](https://oraculo-do-mestre.streamlit.app/)
+[Portfólio](https://plee47.github.io/) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-ostroski/) · [Site do Oráculo do Mestre](https://oraculo-do-mestre.streamlit.app/)
 
 <details>
 <summary><b>Read in English</b></summary>
